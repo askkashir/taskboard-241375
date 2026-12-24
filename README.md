@@ -5,7 +5,9 @@ Web Engineering and AI · Assignment 01 · Advanced React Component Architecture
 
 ## Open the dashboard
 
-Follow the steps under **Develop and test** to run it locally. After `npm run build`, **dist/Taskboard.html** is a single file that opens directly in a modern browser. It contains the production JavaScript, React runtime, CSS and inline artwork, and needs no server, sign-in or remote assets. The separate dist/index.html entry is intended for an HTTP server.
+**Live site:** https://taskboard-241375.vercel.app
+
+To run it locally, follow the steps under **Develop and test**. After `npm run build`, **dist/Taskboard.html** is a single file that opens directly in a modern browser. It contains the production JavaScript, React runtime, CSS and inline artwork, and needs no server, sign-in or remote assets. The separate dist/index.html entry is intended for an HTTP server.
 
 Data is saved in the browser, per address. Browsers can restrict storage for files opened directly. If saving fails, Summit displays a warning and keeps working in memory.
 
@@ -39,7 +41,7 @@ Open the loopback address Vite prints. Stop it with Ctrl+C. Other commands work 
 
 ## Deployment
 
-Vercel builds the project from the repository root. Generated files under dist are ignored by Git and rebuilt on each deployment.
+The live site is hosted on Vercel, which builds the project from the repository root. Generated files under dist are ignored by Git and rebuilt on each deployment.
 
 | Setting | Value |
 | --- | --- |
